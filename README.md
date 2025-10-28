@@ -26,5 +26,14 @@ This project automates the aggregation and analysis of global sales performance 
 2. Run the script in your preferred Python environment.
 3. The output Excel file `Global_Sales.xlsx` will be saved automatically in the same directory.
 
+# Insights
+
+This analysis supports business intelligence teams by providing quick access to sales performance metrics that guide inventory management, pricing decisions, and strategic planning.
+
+# Author
+
+Godwin Langat
+Data Analyst | Python | Power BI | Retail Analytics
+
 ```bash
 python global_sales_analysis.py
